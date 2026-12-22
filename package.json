@@ -1,0 +1,38 @@
+{
+  "name": "envgap",
+  "version": "0.1.0",
+  "description": "Compare the environment variables your code reads with .env.example: missing, unused, declared twice. Never prints values.",
+  "type": "module",
+  "bin": {
+    "envgap": "bin/envgap.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "environment-variables",
+    "cli",
+    "ai",
+    "llm",
+    "config",
+    "docker-compose",
+    "github-actions",
+    "ci"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/envgap.git"
+  }
+}
